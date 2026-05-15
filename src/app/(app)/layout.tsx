@@ -1,9 +1,11 @@
 import { Sidebar } from '@/components/layout/sidebar'
 import { BottomNav } from '@/components/layout/bottom-nav'
+import { ProgressBar } from '@/components/layout/progress-bar'
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex h-screen bg-gray-50">
+      <ProgressBar />
       <div className="hidden md:flex">
         <Sidebar />
       </div>
