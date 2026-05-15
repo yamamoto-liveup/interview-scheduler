@@ -33,20 +33,20 @@ export default async function DashboardPage() {
   ])
 
   return (
-    <div className="p-8">
-      <div className="mb-8">
-        <h1 className="text-2xl font-bold text-gray-900">ダッシュボード</h1>
-        <p className="text-gray-500 mt-1">採用状況のサマリー</p>
+    <div className="p-4 md:p-8">
+      <div className="mb-4 md:mb-8">
+        <h1 className="text-xl md:text-2xl font-bold text-gray-900">ダッシュボード</h1>
+        <p className="text-gray-500 mt-1 text-sm">採用状況のサマリー</p>
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-8">
+      <div className="grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4 mb-4 md:mb-8">
         <Card>
-          <CardContent className="p-6">
+          <CardContent className="p-4 md:p-6">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-gray-500">選考中の候補者</p>
-                <p className="text-3xl font-bold text-gray-900 mt-1">{totalCandidates ?? 0}</p>
+                <p className="text-2xl md:text-3xl font-bold text-gray-900 mt-1">{totalCandidates ?? 0}</p>
               </div>
               <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
                 <Users className="w-6 h-6 text-blue-600" />
@@ -55,11 +55,11 @@ export default async function DashboardPage() {
           </CardContent>
         </Card>
         <Card>
-          <CardContent className="p-6">
+          <CardContent className="p-4 md:p-6">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-gray-500">今後の面接</p>
-                <p className="text-3xl font-bold text-gray-900 mt-1">{upcomingInterviews?.length ?? 0}</p>
+                <p className="text-2xl md:text-3xl font-bold text-gray-900 mt-1">{upcomingInterviews?.length ?? 0}</p>
               </div>
               <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
                 <Calendar className="w-6 h-6 text-green-600" />
@@ -68,11 +68,11 @@ export default async function DashboardPage() {
           </CardContent>
         </Card>
         <Card>
-          <CardContent className="p-6">
+          <CardContent className="p-4 md:p-6">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-gray-500">未完了タスク</p>
-                <p className="text-3xl font-bold text-gray-900 mt-1">{pendingTasks?.length ?? 0}</p>
+                <p className="text-2xl md:text-3xl font-bold text-gray-900 mt-1">{pendingTasks?.length ?? 0}</p>
               </div>
               <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center">
                 <CheckSquare className="w-6 h-6 text-yellow-600" />
@@ -81,11 +81,11 @@ export default async function DashboardPage() {
           </CardContent>
         </Card>
         <Card>
-          <CardContent className="p-6">
+          <CardContent className="p-4 md:p-6">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-gray-500">今週の面接</p>
-                <p className="text-3xl font-bold text-gray-900 mt-1">
+                <p className="text-2xl md:text-3xl font-bold text-gray-900 mt-1">
                   {upcomingInterviews?.filter(i => {
                     const d = new Date(i.start_at)
                     const now = new Date()
@@ -103,7 +103,7 @@ export default async function DashboardPage() {
         </Card>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
         {/* Upcoming Interviews */}
         <Card>
           <CardHeader className="flex flex-row items-center justify-between">
